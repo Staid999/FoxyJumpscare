@@ -11,7 +11,7 @@ using UnityEngine;
 
 namespace FoxyJumpscare
 {
-    [BepInPlugin("com.local.foxyjumpscare", "Foxy Jumpscare", "1.0.0")]
+    [BepInPlugin("com.staid.foxyjumpscare", "Foxy Jumpscare", "1.0.0")]
     public class Plugin : BasePlugin
     {
         internal static ManualLogSource Logger;
