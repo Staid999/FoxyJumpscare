@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>FoxyJumpscare</AssemblyName>
+    <Version>1.0.0</Version>
+    <GameDir>F:\SPT\</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)BepInEx\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(GameDir)BepInEx\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(GameDir)BepInEx\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(GameDir)BepInEx\interop\Il2Cppmscorlib.dll" Private="false" />
+    <Reference Include="$(GameDir)BepInEx\interop\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(GameDir)BepInEx\interop\UnityEngine.IMGUIModule.dll" Private="false" />
+    <Reference Include="$(GameDir)BepInEx\interop\UnityEngine.ImageConversionModule.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="Install" AfterTargets="Build">
+    <PropertyGroup><Out>$(GameDir)BepInEx\plugins\FoxyJumpscare\</Out></PropertyGroup>
+    <RemoveDir Directories="$(Out)" />
+    <ItemGroup><Assets Include="assets\**\*.*" /></ItemGroup>
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(Out)" />
+    <Copy SourceFiles="@(Assets)" DestinationFolder="$(Out)%(RecursiveDir)" />
+  </Target>
+</Project>
