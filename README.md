@@ -35,4 +35,4 @@ The build **replaces** `BepInEx\plugins\FoxyJumpscare` with the new DLL and asse
 ## Credits
 
 - Foxy and Five Nights at Freddy's belong to Scott Cawthon. This is an unofficial fan mod.
-- Green screen video: _add the creator's name and link here_
+- Green screen video: https://www.youtube.com/watch?v=O8yYqVspInc
